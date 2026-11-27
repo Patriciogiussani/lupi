@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#FAF8F5;color:#2D2A26;font-family:'Nunito',system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.card{background:#fff;border:1px solid #EFECE6;border-radius:24px;box-shadow:0 8px 24px rgba(149,138,122,.06);padding:16px}
+.btn{background:#6BCB77;color:#fff;font-weight:800;border-radius:16px;padding:12px 18px}
+.inp{width:100%;border:1px solid #EFECE6;border-radius:14px;padding:10px 12px;background:#fff}
